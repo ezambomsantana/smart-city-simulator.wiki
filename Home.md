@@ -10,4 +10,4 @@ Table of Contents
 1. Installing SCSimulator - https://github.com/ezambomsantana/smart-city-simulator/wiki/Installation
 2. SCSimulator Architecture - https://github.com/ezambomsantana/smart-city-simulator/wiki/Architecture
 3. SCSimulator Actors - https://github.com/ezambomsantana/smart-city-simulator/wiki/Actors
-4. SCSimulator Videos
+4. SCSimulator Videos - https://github.com/ezambomsantana/smart-city-simulator/wiki/Videos
