@@ -1,5 +1,6 @@
 Following the Sim-Diasca programming model, SCSimulator implements a set of actors to simulate Smart Cities complex scenarios. An actor is Erlang class (using Erlang WOOPER extension) with attributes that store its state and methods that implement its actions. Figure 1 presents the class diagram of the current version of SCSimulator. The yellow classes are from the Version 1.0 of the simulator, and the blue classes are included in Version 1.1.
 
+![UML Class DIagram](http://oabcoach.esy.es/uml.png)
 Figura 1 - Current version of SCSimulator.
 
 The list bellow describes the actors included in each version of the simulator.
