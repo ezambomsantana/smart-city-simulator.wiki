@@ -5,3 +5,8 @@ SCSimulator is an open-source, scalable Smart City simulator with the aim of sim
 ![Mapa](http://oabcoach.esy.es/mapa.png)
 Figure 1 - SCSimulator.
 
+Table of Contents
+
+1. Installing SCSimulator -
+2. SCSimulator Architecture -
+3. SCSimulator Actors -
